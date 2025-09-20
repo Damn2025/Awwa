@@ -1,0 +1,78 @@
+import type { User } from '../types/User';
+export const users: User[] = [
+  {
+    id: "U001",
+    name: "Rajesh Sharma",
+    userType: "L3",
+    designation: "Havildar",
+    email: "rajesh.sharma@example.com",
+    password: "1234",
+    department: "Infantry",
+    location: "Delhi",
+    spouseName: "Priya Sharma",
+    age: 42,
+    dob: "1983-05-14",
+    childrenNames: ["Aarav Sharma", "Anaya Sharma"],
+    photoUrl: "https://randomuser.me/api/portraits/men/11.jpg"
+  },
+  {
+    id: "U002",
+    name: "Sunita Verma",
+    userType: "L3",
+    designation: "Naik",
+    email: "sunita.verma@example.com",
+    password: "1234",
+    department: "Medical Corps",
+    location: "Pune",
+    spouseName: "Amit Verma",
+    age: 38,
+    dob: "1987-03-09",
+    childrenNames: ["Ishaan Verma"],
+    photoUrl: "https://randomuser.me/api/portraits/women/21.jpg"
+  },
+  {
+    id: "U003",
+    name: "Michael Johnson",
+    userType: "L3",
+    designation: "Corporal",
+    email: "michael.johnson@example.com",
+    password: "1234",
+    department: "Artillery",
+    location: "Bengaluru",
+    spouseName: "Laura Johnson",
+    age: 45,
+    dob: "1980-08-02",
+    childrenNames: ["Sophia Johnson", "James Johnson", "Liam Johnson"],
+    photoUrl: "https://randomuser.me/api/portraits/men/31.jpg"
+  },
+  {
+    id: "U004",
+    name: "Fatima Khan",
+    userType: "L3",
+    designation: "Lance Naik",
+    email: "fatima.khan@example.com",
+    password: "1234",
+    department: "Signals",
+    location: "Lucknow",
+    spouseName: "Imran Khan",
+    age: 34,
+    dob: "1991-11-18",
+    childrenNames: [],
+    photoUrl: "https://randomuser.me/api/portraits/women/41.jpg"
+  },
+  {
+    id: "U005",
+    name: "Anil Mehta",
+    userType: "L3",
+    designation: "Sepoy",
+    email: "anil.mehta@example.com",
+    password: "1234",
+    department: "Engineering",
+    location: "Jaipur",
+    spouseName: "Ritika Mehta",
+    age: 29,
+    dob: "1996-07-07",
+    childrenNames: ["Kabir Mehta"],
+    photoUrl: "https://randomuser.me/api/portraits/men/45.jpg"
+  }
+];
